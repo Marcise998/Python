@@ -1,0 +1,12 @@
+# вводные данные
+NALOG_RATE = 0.13
+salary_without_nalog = float(input("Введите ваш годовой доход: "))
+
+#расчет налога
+nalog = salary_without_nalog * NALOG_RATE
+salary_year = salary_without_nalog - nalog
+
+#вывод
+print(f"общая сумма дохода {salary_without_nalog:.2f} руб.")
+print(f"Сумма налога {nalog:.2f} руб.")
+print(f"оход после вычета налога {salary_year:.2f} руб.")
