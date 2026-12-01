@@ -1,0 +1,11 @@
+# константа
+USD_TO_RUB = 82.90
+
+# расчет функции
+def convert_usd_to_rub(amount_usd):
+    return amount_usd * USD_TO_RUB
+amount_usd = float(input("Введите сумму в долларах: "))
+result = convert_usd_to_rub(amount_usd)
+
+# вывод
+print(f"{amount_usd:.2f} долларов = {result:.2f} рублей")
