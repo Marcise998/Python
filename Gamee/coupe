@@ -1,0 +1,8 @@
+# константа
+seats_in_coupe = 4
+
+# команда
+seat_number = int(input("введите место от 1 до 36: "))
+
+# вывод
+print("купе в котором введенное место", (seat_number - 1) // seats_in_coupe + 1)
