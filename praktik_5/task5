@@ -1,0 +1,32 @@
+# вводные данные
+BANKNOTES = [5000, 2000, 1000, 500, 200, 100]
+amount = int(input("Введите сумму для снятия: "))
+
+# решение задачи #
+
+# для 5000
+banknote_5000 = amount // 5000
+amount = amount % 5000
+
+# для 2000
+banknote_2000 = amount // 2000
+amount = amount % 2000
+
+# для 1000
+banknote_1000 = amount // 1000
+amount = amount % 1000
+
+# для 500
+banknote_500 = amount // 500
+amount = amount % 500
+
+# для 100
+banknote_100 = amount // 100
+
+# вывод
+print("Банкомат выдаст: ")
+print(f"Купюр 5000 рублей: {banknote_5000}")
+print(f"Купюр 2000 рублей: {banknote_2000}")
+print(f"Купюр 1000 рублей: {banknote_1000}")
+print(f"Купюр 500 рублей: {banknote_500}")
+print(f"Купюр 100 рублей: {banknote_100}")
