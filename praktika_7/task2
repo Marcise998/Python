@@ -1,6 +1,7 @@
 # ввод данных
 import random
 
+print()
 status = input("Введите статус заказа: ")
 
 match status:
@@ -30,11 +31,12 @@ match status:
         emoji = '❌'
         time = "-"
     case _:
-        print('❌Неизвестный статус!❌')
+        print(f'❌Неизвестный статус: {status}')
         print('============================')
         print('❗Доступные статусы: pending, processing, shipped, delivered, cancelled.')
         print('============================')
 
+print()
 print("📦СТАТУС ВАШЕГО ЗАКАЗ📦")
 print('================================')
 print(f"Статус: {name} {emoji}")
