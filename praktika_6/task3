@@ -4,7 +4,7 @@ x1, y1, = map (int, input("Введите введите первые коорд
 x2, y2, = map (int, input("Введите введите вторые координаты (x/y): ").split())
 
 # решение
-if (x1 % 2 == 1 and y1 % 2 == 1) and (x2 % 2 == 1 and y2 % 2 == 1):
+if (x1 + y1) % 2 == (x2 + y2) % 2:
     print("YES")
 else:
     print("NO")
