@@ -1,0 +1,10 @@
+# вводные данные
+print("Ход слона")
+x1, y1, = map (int, input("ведите стартовые координаты (x/y): ").split())
+x2, y2, = map (int, input("Введите введите куда переместится (x/y): ").split())
+
+# решение
+if abs(x1 - x2) == abs(y1 - y2):
+    print("YES")
+else:
+    print("NO")
