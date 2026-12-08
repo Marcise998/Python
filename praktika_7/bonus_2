@@ -1,0 +1,17 @@
+# ввод данных
+num_1 = float(input("Введите первое число: "))
+operation = input("Введите символ операции ( +, -, *, /): ")
+num_2 = float(input("Введите второе число: "))
+
+# выполнение
+match operation:
+    case "+":
+        print(f"{num_1} + {num_2} = {num_1 + num_2}")
+    case "-":
+        print(f"{num_1} - {num_2} = {num_1 - num_2}")
+    case "*":
+        print(f"{num_1} * {num_2} = {num_1 * num_2}")
+    case "/":
+        print(f"{num_1} / {num_2} = {num_1 / num_2}")
+    case _:
+        print(f"❌Неизвестная операция: {operation}❌")
