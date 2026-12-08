@@ -1,0 +1,21 @@
+# входные данные
+karman = int(input("Введите номер кармана: "))
+
+# решение
+if karman < 0 or karman > 36:
+    print("ошибка ввода")
+# зеленый
+elif karman == 0:
+    print("Зеленый карман")
+# красный
+elif karman <= 10 or karman >= 19 and karman <= 28:
+    if karman % 2 == 1:
+        print("Красный карман")
+    else:
+        print("Черный карман")
+# черный
+elif karman <= 18 or karman >= 29:
+    if karman % 2 == 1:
+        print("Черный карман")
+    else:
+        print("Красный карман")
