@@ -1,0 +1,43 @@
+# ввод данных
+import random
+
+status = input("Введите статус заказа: ")
+
+match status:
+    case "pending":
+        name = "в ожидании"
+        descr = "Заказ ожидает обработки"
+        emoji = '🕒'
+        time = f'{random.randint(1, 2)} дня'
+    case "processing":
+        name = "в обработке"
+        descr = "Заказ обрабатывается"
+        emoji = '⚙️'
+        time = f'{random.randint(2, 5)} дня'
+    case "shipped":
+        name = "отправлено"
+        descr = "Спешит к вам"
+        emoji = '✈️'
+        time = f'{random.randint(5, 14)} дней'
+    case "delivered":
+        name = "доставлено"
+        descr = "Вы забрали заказ"
+        emoji = '✅'
+        time = "Доставлено за n дней"
+    case "cancelled":
+        name = "отменено"
+        descr = "вы не достойны заказа"
+        emoji = '❌'
+        time = "-"
+    case _:
+        print('❌Неизвестный статус!❌')
+        print('============================')
+        print('❗Доступные статусы: pending, processing, shipped, delivered, cancelled.')
+        print('============================')
+
+print("📦СТАТУС ВАШЕГО ЗАКАЗ📦")
+print('================================')
+print(f"Статус: {name} {emoji}")
+print(f"Описание: {descr}")
+print(f"Примерное время: {time}")
+print('================================')
