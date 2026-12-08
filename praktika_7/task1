@@ -1,0 +1,21 @@
+# ввод данных
+raiting = int(input("Введите вашу оценку (0-10): "))
+
+# логика выполнения
+match raiting:
+    case 10 | 9:
+        result = "Отличный продукт!😍"
+        messages = "рекомендую в первую очередь💯"
+    case 8 | 7 | 6:
+        result = "Хороший продукт🙂"
+        messages = "можно брать!"
+    case 5 | 4 | 3:
+        result = "Средний продукт😐"
+        messages = "можно попробовать"
+    case 2 | 1 | 0:
+        result = "Ужасный!"
+        messages = "не рекомендуется.❌"
+    case _:
+        result = "Неизвестная оценка"
+print(f"Ваша оценка: {raiting} - {result}")
+print(f"Комментарий: {messages}")
