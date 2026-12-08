@@ -1,0 +1,12 @@
+# входные данные
+temp = int(input("Введите вашу температуру: "))
+pressure = int(input("Введите ваше давление: "))
+puls = int(input("Введите ваш пульс: "))
+
+# логика анализа
+if  temp == 36 or temp == 37 and 130 >= pressure >= 110 and 100 >= puls >= 60:
+    print("нормальное состояние")
+elif temp > 38 or temp < 35 and pressure < 105 or pressure > 140 and puls < 55 or puls > 110:
+    print("требуется врач")
+else:
+    print("Легкое недомагание")
