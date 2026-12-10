@@ -1,0 +1,7 @@
+#2
+factor = int(input("Введите факториал: "))
+f = 1
+
+for i in range (1, factor + 1):
+    f *= i
+    print(f)
