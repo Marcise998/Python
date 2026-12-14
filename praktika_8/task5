@@ -1,0 +1,18 @@
+# входные даныне
+print('Сколько чисел готовы ввести?')
+n = int(input('введите: '))
+max1 = 0
+max2 = 0
+
+#вэаэвэ
+for i in range (n):
+    num2 = int(input('числа для программы:'))
+
+    if num2 > max1:
+        max2 = max1
+        max1 = num2
+    elif num2 > max2:
+        max2 = num2
+
+print(max1)
+print(max2)
