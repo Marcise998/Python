@@ -1,0 +1,19 @@
+import random
+
+# машина загадала число
+number = random.randint (1,10)
+
+# алгоритм отгадывания
+for i in range (3):
+    person = int(input("Введите число: "))
+    if person == number:
+        print("Вы угадали!")
+        break
+    else:
+        print("Неверно.")
+        if person < number:
+            print('Число больше')
+        else:
+            print('Число меньше')
+else:
+    print(f"Неверно. машина загадала: {number}")
