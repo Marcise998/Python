@@ -1,0 +1,14 @@
+# константа
+a = True
+
+# вод числа
+for i in range (10):
+    n = int(input('Введите числа для проверки: '))
+    if n % 2 != 0:
+        a = False
+
+# вывод результата
+if a:
+    print('YES')
+else:
+    print('NO')
