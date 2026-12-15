@@ -1,0 +1,31 @@
+# входные данные
+plata = int(input('Сколько вы должны ведьмаку: '))
+count25 = 0
+count10 = 0
+count5 = 0
+count1 = 0
+
+# алгоритм работы
+while plata >= 25:
+    plata -= 25
+    count25 += 1
+
+print(f'Монет по 25: {count25}')
+while plata >= 10:
+    plata -= 10
+    count10 += 1
+
+print(f'Монет по 10: {count10}')
+while plata >= 5:
+    plata -= 5
+    count5 += 1
+
+print(f'Монет по 5: {count5}')
+while plata >= 1:
+    plata -= 1
+    count1 += 1
+
+# вывод
+print(f'Монет по 1: {count1}')
+print(f'')
+print(f'Всего монет: {count25 + count10 + count1 + count5}')
