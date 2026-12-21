@@ -1,0 +1,17 @@
+# создание строки
+import random
+
+variations = []
+
+# Логика кода
+# быки
+for buls in range (1, 11):
+    # коровы
+    for cows in range (1, 21):
+        # телята
+        for tilenok in range (1, 201):
+            # выводы
+            if ((buls + cows + tilenok) >= 1) and (20 * buls + 10 * cows + tilenok == 200):
+                # вносим вывод в конце строки и дальнейший вывод
+                variations.append(f'Быков: {buls}, Коров: {cows}, Телят: {tilenok}')
+print(random.choice(variations))
