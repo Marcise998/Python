@@ -1,0 +1,17 @@
+# Палиндром
+word = input('введите слово: ')
+
+# делаем буквы маленькими
+word = word.lower()
+
+# строка в список
+symbols = list(word)
+
+# задаем вот это и переворачиваем значение
+resev_symb = symbols[::-1]
+
+# сравнение списков
+if symbols == resev_symb:
+    print(f"Палиндром {resev_symb}")
+else:
+    print("Не палиндромк")
