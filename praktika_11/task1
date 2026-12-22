@@ -1,0 +1,11 @@
+# список нечетных чисел
+n = int(input('Введите число больше 0: '))
+
+# создание списка нечетных чисел
+nechetn_number = []
+
+for numbers in range(1, n+1):
+    if numbers % 2 !=0:
+        nechetn_number.append(numbers)
+
+print(f'Числа нечетные списком: {nechetn_number}')
