@@ -1,0 +1,15 @@
+# Ручной подсчет
+marks = [5, 4, 3, 5, 2, 5, 4, 3, 5, 5]
+
+five = 0
+two = 0
+
+# счет 5 и 2
+for mark in marks:
+    if mark == 5:
+        five += 1
+    elif marks == 2:
+        two += 1
+
+print(f'Количество пятерок: {five}')
+print(f'Количество двоек: {two}')
