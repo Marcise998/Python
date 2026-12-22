@@ -1,0 +1,12 @@
+# Ручной поиск индекса
+numbers = [10, 20, 30, 40, 50]
+num_input = int(input('ведите число: '))
+Found = False
+
+for i in range (len(numbers)):
+    if  numbers[i] == num_input:
+        print(f'Индекс числа {num_input}: {i}')
+        Found = True
+        break
+if Found == False:
+    print('Нет такого числа')
