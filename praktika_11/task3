@@ -1,0 +1,11 @@
+#Изменение списка пользователей
+
+users = ['Admin', 'Guest', 'User', 'Bot']
+# user станет Moderator, обычный user ПЕРЕСТАЕТ существовать
+users[2] = 'Moderator'
+# встает заместо последнего в списке
+users[-1] = 'SuperAdmin'
+# прибавка к концу списка
+users.append('Newbie')
+
+print(f'Список пользователей: {users}')
